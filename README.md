@@ -12,8 +12,11 @@ work inside real engineering workflows.
 
 ### Now
 
-- Researching vector search infrastructure with Milvus: index types, partitioning, sharding and embedding ingestion.
-- Building developer tools for AI coding agents.
+Data & AI engineer, working on:
+
+- Large-scale data analytics.
+- Extracting structured information from any kind of file.
+- Clustering face images.
 
 ---
 
